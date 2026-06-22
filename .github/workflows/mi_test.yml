@@ -1,0 +1,18 @@
+name: Validacion Automatizada de IA
+
+on: [push]
+
+jobs:
+  testear_codigo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el codigo del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar entorno de Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Ejecutar script de IA
+        run: python modelo.py
