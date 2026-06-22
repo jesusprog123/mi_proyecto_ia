@@ -1,2 +1,2 @@
 print("Entrenando mi primer modelo de IA")
-print("Activando el Chatbot de Anthropic Claude")
+print("Versión FINAL hecha con Anthropic Claude")
